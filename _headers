@@ -4,3 +4,10 @@
   Cache-Control: public, max-age=86400
 /.well-known/atproto-did
   Content-Type: text/plain
+/*
+  Content-Security-Policy: default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'sha256-sHYU76wM6tSvZyOyxbgjGo7AwhhmoqXg4h9moAmCiFg='; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; manifest-src 'self'; frame-src https://www.youtube-nocookie.com
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+  <title>Sasha Alexander Bosiljevac: Writing</title>
+  <link>https://sashabosiljevac.pages.dev/writing/</link>
+  <atom:link href="https://sashabosiljevac.pages.dev/writing/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Articles by Sasha Alexander Bosiljevac (Sasha Bosiljevac).</description>
+  <language>en</language>
+  <lastBuildDate>Thu, 17 Dec 2026 19:01:42 +0000</lastBuildDate>
+  <item>
+    <title>How My Personal Website Is Built</title>
+    <link>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>How the official websites of Sasha Alexander Bosiljevac are built: plain HTML and CSS, free hosting, structured data, self-hosted fonts, no trackers and open source code.</description>
+  </item>
+  <item>
+    <title>How to Write the Name Sasha Alexander Bosiljevac</title>
+    <link>https://sashabosiljevac.pages.dev/writing/how-to-write-the-name/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/how-to-write-the-name/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>A short style guide to the name Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, short forms, initials, alphabetical order, citations and common misspellings.</description>
+  </item>
+  <item>
+    <title>Why I Keep One Official List of My Accounts</title>
+    <link>https://sashabosiljevac.pages.dev/writing/official-accounts/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/official-accounts/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>Sasha Alexander Bosiljevac on why every official account is listed in one place, and how to check whether a profile using the name is real.</description>
+  </item>
+  <item>
+    <title>Why My Websites Share Only My Name</title>
+    <link>https://sashabosiljevac.pages.dev/writing/only-my-name/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/only-my-name/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>Why the official websites of Sasha Alexander Bosiljevac publish the name and official links but no address, phone number, email or other personal details.</description>
+  </item>
+  <item>
+    <title>Sasha and Alexander: The Names Behind the Name</title>
+    <link>https://sashabosiljevac.pages.dev/writing/sasha-and-alexander/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/sasha-and-alexander/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>Where the names Sasha and Alexander come from, how Sasha became a short form of Alexander, and why the name Sasha Alexander Bosiljevac holds the same name twice.</description>
+  </item>
+  <item>
+    <title>The Seal: A Personal Mark for Sasha Alexander Bosiljevac</title>
+    <link>https://sashabosiljevac.pages.dev/writing/the-seal/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/the-seal/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>How the seal of Sasha Alexander Bosiljevac was designed: the SB monogram, the lettering around it, the ultramarine colour and where it&#x27;s used.</description>
+  </item>
+  <item>
+    <title>Sasha Alexander Bosiljevac: Welcome to My Newsletter</title>
+    <link>https://sashabosiljevac.pages.dev/writing/welcome/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/welcome/</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>An introduction from Sasha Alexander Bosiljevac (Sasha Bosiljevac): why this newsletter exists, how the name is written, and the official websites.</description>
+  </item>
+</channel>
+</rss>
