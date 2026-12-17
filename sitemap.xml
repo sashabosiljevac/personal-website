@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://sashabosiljevac.pages.dev/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod><image:image><image:loc>https://sashabosiljevac.pages.dev/og.png</image:loc></image:image></url>
-  <url><loc>https://sashabosiljevac.pages.dev/about/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/profiles/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/video/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/how-to-write-the-name/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/official-accounts/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/only-my-name/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/sasha-and-alexander/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/the-seal/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
-  <url><loc>https://sashabosiljevac.pages.dev/writing/welcome/</loc><lastmod>2026-12-17T11:23:48-06:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod><image:image><image:loc>https://sashabosiljevac.pages.dev/og.png</image:loc></image:image></url>
+  <url><loc>https://sashabosiljevac.pages.dev/about/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/profiles/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/video/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod><image:image><image:loc>https://sashabosiljevac.pages.dev/video/poster.jpg</image:loc></image:image><video:video><video:thumbnail_loc>https://sashabosiljevac.pages.dev/video/poster.jpg</video:thumbnail_loc><video:title>Sasha Alexander Bosiljevac: official introduction</video:title><video:description>The official introduction of Sasha Alexander Bosiljevac, also written Sasha Bosiljevac: how the name is spelled and the official websites, narrated with captions.</video:description><video:player_loc>https://www.youtube.com/embed/1BQ3Id4RYEs</video:player_loc><video:duration>43</video:duration><video:publication_date>2026-12-17T00:18:29+00:00</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/how-to-write-the-name/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/official-accounts/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/only-my-name/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/sasha-and-alexander/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/the-seal/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
+  <url><loc>https://sashabosiljevac.pages.dev/writing/welcome/</loc><lastmod>2026-12-17T17:49:05+00:00</lastmod></url>
 </urlset>
