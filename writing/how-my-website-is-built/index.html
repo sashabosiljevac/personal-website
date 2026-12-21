@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/">
 <meta property="og:type" content="article">
 <meta property="article:published_time" content="2026-12-17T15:00:00+00:00">
-<meta property="article:modified_time" content="2026-12-17T15:00:00+00:00">
+<meta property="article:modified_time" content="2026-12-21T21:06:51+00:00">
 <meta property="article:author" content="https://sashabosiljevac.pages.dev/about/">
 <meta property="og:site_name" content="Sasha Alexander Bosiljevac">
 <meta property="og:title" content="How My Personal Website Is Built | Sasha Alexander Bosiljevac">
@@ -26,6 +26,8 @@
 <meta name="twitter:description" content="How the official websites of Sasha Alexander Bosiljevac are built: plain HTML and CSS, free hosting, structured data, self-hosted fonts, no trackers and…">
 <meta name="theme-color" content="#1d2bd8">
 <meta name="google-site-verification" content="C4qoXfdDF3TlVp5GgmGtH1HYZhZ23GtCYf-PVzccedU">
+<meta name="google-site-verification" content="EPVCgO2mG1Ys88-J1bdBJVHRy2gsvi1u_F0wE1Ha9pM">
+<meta name="google-site-verification" content="8mtdzBVZDwxdXF_6znqgUrVWMXPJwUyP_z9WxvMFbU0">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -104,7 +106,7 @@
    "about": {
     "@id": "https://sashabosiljevac.pages.dev/#person"
    },
-   "dateModified": "2026-12-17T19:32:42+00:00",
+   "dateModified": "2026-12-21T21:06:51+00:00",
    "inLanguage": "en",
    "primaryImageOfPage": {
     "@type": "ImageObject",
@@ -136,7 +138,7 @@
    "headline": "How My Personal Website Is Built",
    "description": "How the official websites of Sasha Alexander Bosiljevac are built: plain HTML and CSS, free hosting, structured data, self-hosted fonts, no trackers and open source code.",
    "datePublished": "2026-12-17T15:00:00+00:00",
-   "dateModified": "2026-12-17T15:00:00+00:00",
+   "dateModified": "2026-12-21T21:06:51+00:00",
    "author": {
     "@id": "https://sashabosiljevac.pages.dev/#person"
    },
@@ -246,26 +248,26 @@ h3{font-size:18px;margin:28px 0 4px}
 <p>My official websites are deliberately simple. They load fast, they work without JavaScript, they don&#x27;t track visitors, and the code is public. Here&#x27;s how they&#x27;re put together.</p>
 <h2 id="four-small-sites-instead-of-one-big-one">Four small sites instead of one big one</h2>
 <p>Rather than one large site, there are four small ones, each with a single job:</p>
-<ul><li><strong><a href="https://sashabosiljevac.pages.dev/">Personal website</a>:</strong> the introduction, writing, video and the official list of profiles.</li><li><strong><a href="https://sashabosiljevac.netlify.app/">Résumé</a>:</strong> a printable, one-page professional profile.</li><li><strong><a href="https://sashabosiljevac.vercel.app/">Links</a>:</strong> every official link on a single phone-friendly page.</li><li><strong><a href="https://sasha-bosiljevac.pages.dev/">Media kit</a>:</strong> how to write the name, the seal, colours and downloadable images.</li></ul>
+<ul><li><strong><a href="https://sashabosiljevac.pages.dev/">Personal website</a>:</strong> the introduction, writing, video and the official list of profiles.</li><li><strong><a href="https://sashabosiljevac.netlify.app/">Résumé</a>:</strong> a short, printable profile page.</li><li><strong><a href="https://sashabosiljevac.vercel.app/">Links</a>:</strong> every official link on a single phone-friendly page.</li><li><strong><a href="https://sasha-bosiljevac.pages.dev/">Media kit</a>:</strong> how to write the name, the seal, colours and downloadable images.</li></ul>
 <p>Each runs on a different free host: Cloudflare Pages, Netlify and Vercel. If one has a problem, the others stay up.</p>
 <h2 id="plain-html-and-css">Plain HTML and CSS</h2>
 <p>Every page is a plain HTML file with its styles included. There&#x27;s no framework and no build step on the server; a small script turns a single profile file and a few Markdown documents into all four sites. The one bit of JavaScript is on the video, which loads YouTube&#x27;s player only when you press play.</p>
 <h2 id="structured-data">Structured data</h2>
 <p>Each page includes structured data in the schema.org vocabulary: a <code>Person</code> record with the name, its alternate spellings and links to every official profile, plus records for the website, the page, articles and the video. Search engines read this to understand which pages and accounts belong together. The same record is published on its own in the <a href="https://github.com/sashabosiljevac/official-links">official-links repository</a>.</p>
 <h2 id="fonts-speed-and-accessibility">Fonts, speed and accessibility</h2>
-<p>The sites use two open-source typefaces, Spectral and Inter, served from the sites themselves rather than from a font service, and trimmed to the characters actually needed. In Google&#x27;s Lighthouse checks the sites score between 97 and 100 for speed and 100 for accessibility, best practices and SEO. All of them support light and dark mode and can be navigated with a keyboard.</p>
+<p>The sites use three open-source typefaces, Spectral, Inter and Archivo, served from the sites themselves rather than from a font service, and trimmed to the characters actually needed. In Google&#x27;s Lighthouse checks the sites score between 97 and 100 for speed and 100 for accessibility, best practices and SEO. All of them support light and dark mode and can be navigated with a keyboard.</p>
 <h2 id="privacy">Privacy</h2>
 <p>There are no cookies, no analytics and no third-party trackers. The sites publish my name and links to my official accounts, and nothing else about me.</p>
 <h2 id="the-code">The code</h2>
 <p>The source of the personal website is public in the <a href="https://github.com/sashabosiljevac/personal-website">personal-website repository</a> on GitHub, under the MIT License, and the images are in the <a href="https://github.com/sashabosiljevac/media-kit">media-kit repository</a>.</p>
 <p><em>Sasha Alexander Bosiljevac</em></p>
 <h2>More writing</h2>
-<ul class="posts"><li><h3><a href="/writing/how-to-write-the-name/">How to Write the Name Sasha Alexander Bosiljevac</a></h3><p>A short style guide to the name Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, short forms, initials, alphabetical order, citations and common misspellings.</p></li><li><h3><a href="/writing/official-accounts/">Why I Keep One Official List of My Accounts</a></h3><p>Sasha Alexander Bosiljevac on why every official account is listed in one place, and how to check whether a profile using the name is real.</p></li><li><h3><a href="/writing/only-my-name/">Why My Websites Share Only My Name</a></h3><p>Why the official websites of Sasha Alexander Bosiljevac publish the name and official links but no address, phone number, email or other personal details.</p></li></ul>
+<ul class="posts"><li><h3><a href="/writing/how-to-write-the-name/">How to Write the Name Sasha Alexander Bosiljevac</a></h3><p>A short style guide to the name Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, pronunciation, short forms, initials, citations and common misspellings.</p></li><li><h3><a href="/writing/official-accounts/">Why I Keep One Official List of My Accounts</a></h3><p>Sasha Alexander Bosiljevac on why every official account is listed in one place, and how to check whether a profile using the name is real.</p></li><li><h3><a href="/writing/only-my-name/">Why My Websites Share Only My Name</a></h3><p>Why the official websites of Sasha Alexander Bosiljevac publish the name and official links but no address, phone number, email or other personal details.</p></li></ul>
 <p><a class="more" href="/writing/">All writing</a> · <a class="more" href="/about/">About Sasha Alexander Bosiljevac</a></p>
 </main>
 <aside class="box" aria-label="Quick facts"><div class="plate"><img src="/seal-white.svg" width="224" height="224" alt="Seal of Sasha Alexander Bosiljevac"></div><p class="cap">Sasha Alexander Bosiljevac</p><dl><div><dt>Known as</dt><dd>Sasha Bosiljevac</dd></div><div><dt>Given name</dt><dd>Sasha</dd></div><div><dt>Middle name</dt><dd>Alexander</dd></div><div><dt>Family name</dt><dd>Bosiljevac</dd></div><div><dt>Résumé</dt><dd><a href="https://sashabosiljevac.netlify.app/">sashabosiljevac.netlify.app</a></dd></div><div><dt>Links</dt><dd><a href="https://sashabosiljevac.vercel.app/">sashabosiljevac.vercel.app</a></dd></div><div><dt>Media kit</dt><dd><a href="https://sasha-bosiljevac.pages.dev/">sasha-bosiljevac.pages.dev</a></dd></div><div><dt>Profiles</dt><dd><a href="/profiles/">Official list</a></dd></div></dl></aside>
 </div>
 </div>
-<footer class="foot"><div class="wrap"><p>© 2026 Sasha Alexander Bosiljevac. Updated December 17, 2026.</p><p class="links"><a href="https://sashabosiljevac.netlify.app/">Résumé site</a><a href="https://sashabosiljevac.vercel.app/">Links page</a><a href="https://sasha-bosiljevac.pages.dev/">Media kit</a><a href="/profiles/">Profiles</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p>© 2026 Sasha Alexander Bosiljevac. Updated December 21, 2026.</p><p class="links"><a href="https://sashabosiljevac.netlify.app/">Résumé site</a><a href="https://sashabosiljevac.vercel.app/">Links page</a><a href="https://sasha-bosiljevac.pages.dev/">Media kit</a><a href="/profiles/">Profiles</a></p></div></footer>
 </body>
 </html>
