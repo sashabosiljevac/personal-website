@@ -6,14 +6,14 @@
   <atom:link href="https://sashabosiljevac.pages.dev/writing/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles by Sasha Alexander Bosiljevac (Sasha Bosiljevac).</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 21:14:23 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 22:36:41 +0000</lastBuildDate>
   <item>
     <title>How My Personal Website Is Built</title>
     <link>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</link>
     <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</guid>
     <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
-    <description>How the official websites of Sasha Alexander Bosiljevac are built: plain HTML and CSS, free hosting, structured data, self-hosted fonts, no trackers and open source code.</description>
+    <description>How the official websites of Sasha Alexander Bosiljevac are built: plain HTML and CSS, free hosting, structured data and no trackers.</description>
   </item>
   <item>
     <title>How to Write the Name Sasha Alexander Bosiljevac</title>
@@ -21,7 +21,7 @@
     <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/how-to-write-the-name/</guid>
     <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
-    <description>A short style guide to the name Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, pronunciation, short forms, initials, citations and common misspellings.</description>
+    <description>How to write Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, pronunciation, short forms, initials, citations and common misspellings.</description>
   </item>
   <item>
     <title>All My Official Accounts, in One List</title>
@@ -37,7 +37,7 @@
     <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/sasha-and-alexander/</guid>
     <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
-    <description>Where the names Sasha and Alexander come from, how Sasha became a short form of Alexander, and why the name Sasha Alexander Bosiljevac holds the same name twice.</description>
+    <description>Where the names Sasha and Alexander come from, and why the name Sasha Alexander Bosiljevac holds, in a sense, the same name twice.</description>
   </item>
   <item>
     <title>The Seal: A Personal Mark for Sasha Alexander Bosiljevac</title>
