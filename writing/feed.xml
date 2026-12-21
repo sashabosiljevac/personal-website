@@ -6,7 +6,7 @@
   <atom:link href="https://sashabosiljevac.pages.dev/writing/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles by Sasha Alexander Bosiljevac (Sasha Bosiljevac).</description>
   <language>en</language>
-  <lastBuildDate>Mon, 21 Dec 2026 21:06:52 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 21:14:23 +0000</lastBuildDate>
   <item>
     <title>How My Personal Website Is Built</title>
     <link>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</link>
@@ -24,20 +24,12 @@
     <description>A short style guide to the name Sasha Alexander Bosiljevac (Sasha Bosiljevac): spelling, pronunciation, short forms, initials, citations and common misspellings.</description>
   </item>
   <item>
-    <title>Why I Keep One Official List of My Accounts</title>
+    <title>All My Official Accounts, in One List</title>
     <link>https://sashabosiljevac.pages.dev/writing/official-accounts/</link>
     <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/official-accounts/</guid>
     <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
     <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
-    <description>Sasha Alexander Bosiljevac on why every official account is listed in one place, and how to check whether a profile using the name is real.</description>
-  </item>
-  <item>
-    <title>Why My Websites Share Only My Name</title>
-    <link>https://sashabosiljevac.pages.dev/writing/only-my-name/</link>
-    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/only-my-name/</guid>
-    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
-    <description>Why the official websites of Sasha Alexander Bosiljevac publish the name and official links but no address, phone number, email or other personal details.</description>
+    <description>Where to find Sasha Alexander Bosiljevac online: one list of official websites and accounts, the username on each network, and how the list is kept in sync.</description>
   </item>
   <item>
     <title>Sasha and Alexander: The Names Behind the Name</title>
