@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sashabosiljevac.pages.dev/sitemap.xml
+Sitemap: https://sashabosiljevac.vercel.app/all-sites.xml
