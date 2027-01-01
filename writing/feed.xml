@@ -6,7 +6,15 @@
   <atom:link href="https://sashabosiljevac.pages.dev/writing/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles by Sasha Alexander Bosiljevac (Sasha Bosiljevac).</description>
   <language>en</language>
-  <lastBuildDate>Fri, 01 Jan 2027 15:33:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 15:46:12 +0000</lastBuildDate>
+  <item>
+    <title>Five Things I Learned from Four Small Websites</title>
+    <link>https://sashabosiljevac.pages.dev/writing/five-things-four-small-websites/</link>
+    <guid isPermaLink="true">https://sashabosiljevac.pages.dev/writing/five-things-four-small-websites/</guid>
+    <pubDate>Fri, 01 Jan 2027 15:00:00 +0000</pubDate>
+    <dc:creator>Sasha Alexander Bosiljevac</dc:creator>
+    <description>Sasha Alexander Bosiljevac on running four small websites: smaller fonts, video on iPhones, pages that won&#x27;t go away, and why one list beats many.</description>
+  </item>
   <item>
     <title>How My Personal Website Is Built</title>
     <link>https://sashabosiljevac.pages.dev/writing/how-my-website-is-built/</link>
